@@ -1,0 +1,14 @@
+name: Quadron
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base
+  - r-domc
+  - r-foreach
+  - r-itertools
+  - r-plyr
+  - r-caret
+  - r-data.table
+# Install R package xgboost 0.4-4 separately following Quadron.R.

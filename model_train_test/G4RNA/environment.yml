@@ -1,0 +1,8 @@
+name: G4RNA
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python
+  - biopython

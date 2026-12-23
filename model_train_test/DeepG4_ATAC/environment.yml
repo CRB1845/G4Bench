@@ -1,0 +1,12 @@
+name: DeepG4_ATAC
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.7.12
+  - tensorflow=2.6.2
+  - protobuf=3.18.1
+  - pip
+  - pip:
+      - h5py==3.8.0

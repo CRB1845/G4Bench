@@ -1,0 +1,16 @@
+**/results/
+**/__pycache__/
+*.pyc
+*.fai
+*.bw.tmp
+
+/example_data/reference/hg38.fa
+/example_data/ATAC/*.bedGraph
+/example_data/ATAC/*.bw
+/example_data/G4mismatch/*.bw
+/example_data/G4RNA/test.fasta
+/example_data/G4RNA/scores.tsv
+
+**/results_geo_demo/
+/example_data/**/*.tmp
+/example_data/**/tmp*/

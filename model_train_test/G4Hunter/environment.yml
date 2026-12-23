@@ -1,0 +1,8 @@
+name: G4Hunter
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base
+  - bioconductor-s4vectors
